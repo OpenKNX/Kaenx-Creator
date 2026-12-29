@@ -996,6 +996,7 @@ namespace Kaenx.Creator.Classes
 
                     case "TypeTime":
                         ptype.Type = ParameterTypes.Time;
+                        ptype.SizeInBit = (int?)xsub.Attribute("SizeInBit") ?? ptype.SizeInBit;
                         ptype.UIHint = xsub.Attribute("UIHint")?.Value ?? "";
                         ptype.Increment = xsub.Attribute("Unit").Value;
                         ptype.Min = xsub.Attribute("minInclusive").Value.Replace('.', ',');
